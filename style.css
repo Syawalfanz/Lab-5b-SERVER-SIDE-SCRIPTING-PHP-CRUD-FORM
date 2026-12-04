@@ -1,0 +1,163 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #eef1f6;
+    margin: 0;
+    padding: 50px 16px;
+    color: #333;
+}
+
+.container {
+    max-width: 420px;
+    margin: 0 auto;
+    background: #fff;
+    padding: 28px 32px;
+    border-radius: 10px;
+    box-shadow: 0 2px 14px rgba(0, 0, 0, 0.08);
+}
+
+.container.wide {
+    max-width: 900px;
+}
+
+h1, h2 {
+    margin-top: 0;
+    color: #1a3d6d;
+}
+
+label {
+    display: block;
+    margin: 14px 0 5px;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+input[type="text"],
+input[type="password"],
+select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #c9ced6;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+input[type="text"]:focus,
+input[type="password"]:focus,
+select:focus {
+    outline: none;
+    border-color: #1a73e8;
+    box-shadow: 0 0 0 2px rgba(26, 115, 232, 0.15);
+}
+
+input[type="submit"],
+.btn {
+    display: inline-block;
+    background: #1a73e8;
+    color: #fff;
+    border: none;
+    padding: 10px 22px;
+    border-radius: 6px;
+    font-size: 14px;
+    cursor: pointer;
+    text-decoration: none;
+    margin-top: 20px;
+}
+
+input[type="submit"]:hover,
+.btn:hover {
+    background: #1558b0;
+}
+
+.btn-grey {
+    background: #8a8f98;
+}
+
+.btn-grey:hover {
+    background: #6b7078;
+}
+
+.btn-red {
+    background: #d93025;
+    margin-top: 0;
+    padding: 7px 14px;
+}
+
+.btn-red:hover {
+    background: #b3261e;
+}
+
+a {
+    color: #1a73e8;
+}
+
+/* Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 18px;
+}
+
+th, td {
+    padding: 10px 12px;
+    border-bottom: 1px solid #e3e6ea;
+    text-align: left;
+}
+
+th {
+    background: #1a3d6d;
+    color: #fff;
+}
+
+tr:hover td {
+    background: #f5f8ff;
+}
+
+.link-update {
+    color: #1a73e8;
+    font-weight: 600;
+}
+
+.link-delete {
+    color: #d93025;
+    font-weight: 600;
+}
+
+/* Header bar on user list page */
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.topbar p {
+    margin: 4px 0 0;
+    color: #666;
+}
+
+/* Messages */
+.msg {
+    padding: 12px 14px;
+    border-radius: 6px;
+    margin-bottom: 8px;
+}
+
+.msg.error {
+    background: #fdecea;
+    color: #b3261e;
+}
+
+.msg.success {
+    background: #e6f4ea;
+    color: #1e7e34;
+}
+
+.footer-text {
+    margin-top: 24px;
+    font-size: 14px;
+}
